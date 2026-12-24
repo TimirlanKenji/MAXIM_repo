@@ -1,0 +1,15 @@
+LOW-POLY WINTER VILLAGE STARTER - LICENSE (FAB)
+
+Copyright (c) 2026 Mossbyte
+
+If you obtained this product on Fab (fab.com), it is licensed to you under the Fab
+Standard License. The full terms are in the Fab End User License Agreement:
+https://www.fab.com/eula
+
+In short: you may use the assets in your own projects (games, apps, videos, renders),
+and modify them for those projects, as the Fab EULA allows. You may not resell or
+redistribute the assets themselves as assets.
+
+The assets were generated procedurally with code written with the help of an AI
+model, then reviewed and tested by a human. They are provided "as is", without
+warranty of any kind.
